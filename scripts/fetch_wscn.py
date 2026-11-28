@@ -54,12 +54,80 @@ def html_to_text(value: str) -> str:
 
 
 def request_json(url: str) -> dict[str, Any]:
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        if resp.status != 200:
-            raise RuntimeError(f"HTTP {resp.status}: {url}")
-        return json.loads(resp.read().decode("utf-8"))
+    global API_BASE
 
+    hosts = [
+        "api-one.wallstcn.com",
+        "api-one-wscn.awtmt.com",
+    ]
+
+    parts = urllib.parse.urlsplit(url)
+    if parts.netloc in hosts:
+        hosts.remove(parts.netloc)
+        hosts.insert(0, parts.netloc)
+
+    last_error = None
+
+    for attempt in range(3):
+        for host in hosts:
+            target = urllib.parse.urlunsplit(
+                parts._replace(netloc=host)
+            )
+
+            try:
+                req = urllib.request.Request(
+                    target, headers=HEADERS
+                )
+
+                with urllib.request.urlopen(
+                    req, timeout=20
+                ) as resp:
+                    payload = json.loads(
+                        resp.read().decode("utf-8")
+                    )
+
+                data = payload.get("data")
+
+                if not isinstance(data, dict):
+                    raise RuntimeError("API data invalid")
+
+                if not isinstance(data.get("items"), list):
+                    raise RuntimeError("API items invalid")
+
+                new_base = urllib.parse.urlunsplit(
+                    parts._replace(
+                        netloc=host,
+                        query="",
+                        fragment=""
+                    )
+                )
+
+                if API_BASE != new_base:
+                    print(f"切换API：{host}", flush=True)
+
+                API_BASE = new_base
+                return payload
+
+            except (
+                OSError,
+                RuntimeError,
+                ValueError,
+                AttributeError,
+            ) as exc:
+                last_error = exc
+                print(
+                    f"第{attempt + 1}轮请求失败 "
+                    f"[{host}]: {exc}",
+                    file=sys.stderr,
+                    flush=True,
+                )
+
+        if attempt < 2:
+            time.sleep(5 * (attempt + 1))
+
+    raise RuntimeError(
+        f"所有API请求均失败：{last_error}"
+    ) from last_error
 
 def fetch_page(cursor: str | int | None = None) -> tuple[list[dict[str, Any]], Any]:
     params: dict[str, Any] = {
