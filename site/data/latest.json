@@ -4,12 +4,24 @@
   "channel": "global-channel",
   "date": "2026-12-05",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T01:25:35.320398+08:00",
+  "generated_at": "2026-12-05T01:28:01.241735+08:00",
   "window_hours": 168,
   "retention_days": 10,
-  "count": 2608,
-  "history_count": 4041,
+  "count": 2614,
+  "history_count": 4047,
   "items": [
+    {
+      "id": 3210817,
+      "time": "01:25:47",
+      "datetime": "2026-12-05T01:25:47+08:00",
+      "display_time": 1796405147,
+      "title": "法国政府融资成本本周跌约17个基点",
+      "content": "本周，法国10年期国债收益率累跌16.7个基点，周五（12月4日）欧市尾盘报4.535%，在一波V形反转行情中、12月1日尾盘达到4.754%，随后持续下挫。\n\n意大利10年期国债收益率累跌8.6个基点，报4.228%。\n\n西班牙10年期国债收益率累跌8个基点，报3.761%。\n\n希腊10年期国债收益率累跌4.8个基点，报4.091%。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210817",
+      "images": [],
+      "article": null
+    },
     {
       "id": 3210816,
       "time": "01:23:38",
@@ -616,6 +628,54 @@
       "article": null
     },
     {
+      "id": 3210758,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学消费者现况指数初值 50.8，预期 53.1，前值 49.4。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3210758",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210756,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学5年通胀预期初值 3.2，预期 3.3，前值 3.3。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210756",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210757,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学1年通胀预期初值 3.5，预期 3.5，前值 3.7。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210757",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210755,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学消费者信心指数初值 55.7，预期 53.2，前值 51.5。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3210755",
+      "images": [],
+      "article": null
+    },
+    {
       "id": 3210754,
       "time": "22:55:35",
       "datetime": "2026-12-04T22:55:35+08:00",
@@ -1186,30 +1246,6 @@
       "article": null
     },
     {
-      "id": 3210702,
-      "time": "21:30:04",
-      "datetime": "2026-12-04T21:30:04+08:00",
-      "display_time": 1796391004,
-      "title": "",
-      "content": "美国11月劳动力参与率 61.8%，预期 61.9%，前值 61.9%。",
-      "score": 2,
-      "uri": "https://wallstreetcn.com/livenews/3210702",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3210701,
-      "time": "21:30:04",
-      "datetime": "2026-12-04T21:30:04+08:00",
-      "display_time": 1796391004,
-      "title": "",
-      "content": "美国11月非农就业人口变动 -0.6万人，预期 9万人，前值 16.5万人。",
-      "score": 3,
-      "uri": "https://wallstreetcn.com/livenews/3210701",
-      "images": [],
-      "article": null
-    },
-    {
       "id": 3210700,
       "time": "21:30:02",
       "datetime": "2026-12-04T21:30:02+08:00",
@@ -1242,6 +1278,18 @@
       "content": "加拿大11月失业率 6.4%，预期 6.7%，前值 6.7%。",
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3210698",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210699,
+      "time": "21:30:02",
+      "datetime": "2026-12-04T21:30:02+08:00",
+      "display_time": 1796391002,
+      "title": "",
+      "content": "加拿大11月就业参与率 64.7%，预期 64.8%，前值 64.8%。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210699",
       "images": [],
       "article": null
     },
@@ -20431,6 +20479,42 @@
       "article": null
     },
     {
+      "id": 3208555,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI环比初值 -0.6%，预期 -0.5%，前值 0.5%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208555",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3208554,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI同比初值 3.7%，预期 3.8%，前值 4%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208554",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3208553,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI同比初值 3.7%，预期 3.8%，前值 4%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208553",
+      "images": [],
+      "article": null
+    },
+    {
       "id": 3208550,
       "time": "17:54:35",
       "datetime": "2026-12-01T17:54:35+08:00",
@@ -22802,18 +22886,6 @@
       "content": "越南11月制造业PMI 52.1，前值 52.3。",
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3208252",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3208251,
-      "time": "08:30:00",
-      "datetime": "2026-12-01T08:30:00+08:00",
-      "display_time": 1796085000,
-      "title": "",
-      "content": "日本11月制造业PMI终值 53.6，初值 53.7。",
-      "score": 2,
-      "uri": "https://wallstreetcn.com/livenews/3208251",
       "images": [],
       "article": null
     },
@@ -32243,6 +32315,18 @@
   ],
   "history_items": [
     {
+      "id": 3210817,
+      "time": "01:25:47",
+      "datetime": "2026-12-05T01:25:47+08:00",
+      "display_time": 1796405147,
+      "title": "法国政府融资成本本周跌约17个基点",
+      "content": "本周，法国10年期国债收益率累跌16.7个基点，周五（12月4日）欧市尾盘报4.535%，在一波V形反转行情中、12月1日尾盘达到4.754%，随后持续下挫。\n\n意大利10年期国债收益率累跌8.6个基点，报4.228%。\n\n西班牙10年期国债收益率累跌8个基点，报3.761%。\n\n希腊10年期国债收益率累跌4.8个基点，报4.091%。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210817",
+      "images": [],
+      "article": null
+    },
+    {
       "id": 3210816,
       "time": "01:23:38",
       "datetime": "2026-12-05T01:23:38+08:00",
@@ -32848,6 +32932,54 @@
       "article": null
     },
     {
+      "id": 3210758,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学消费者现况指数初值 50.8，预期 53.1，前值 49.4。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3210758",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210756,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学5年通胀预期初值 3.2，预期 3.3，前值 3.3。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210756",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210757,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学1年通胀预期初值 3.5，预期 3.5，前值 3.7。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210757",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210755,
+      "time": "23:00:00",
+      "datetime": "2026-12-04T23:00:00+08:00",
+      "display_time": 1796396400,
+      "title": "",
+      "content": "美国12月密歇根大学消费者信心指数初值 55.7，预期 53.2，前值 51.5。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3210755",
+      "images": [],
+      "article": null
+    },
+    {
       "id": 3210754,
       "time": "22:55:35",
       "datetime": "2026-12-04T22:55:35+08:00",
@@ -33418,30 +33550,6 @@
       "article": null
     },
     {
-      "id": 3210702,
-      "time": "21:30:04",
-      "datetime": "2026-12-04T21:30:04+08:00",
-      "display_time": 1796391004,
-      "title": "",
-      "content": "美国11月劳动力参与率 61.8%，预期 61.9%，前值 61.9%。",
-      "score": 2,
-      "uri": "https://wallstreetcn.com/livenews/3210702",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3210701,
-      "time": "21:30:04",
-      "datetime": "2026-12-04T21:30:04+08:00",
-      "display_time": 1796391004,
-      "title": "",
-      "content": "美国11月非农就业人口变动 -0.6万人，预期 9万人，前值 16.5万人。",
-      "score": 3,
-      "uri": "https://wallstreetcn.com/livenews/3210701",
-      "images": [],
-      "article": null
-    },
-    {
       "id": 3210700,
       "time": "21:30:02",
       "datetime": "2026-12-04T21:30:02+08:00",
@@ -33474,6 +33582,18 @@
       "content": "加拿大11月失业率 6.4%，预期 6.7%，前值 6.7%。",
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3210698",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3210699,
+      "time": "21:30:02",
+      "datetime": "2026-12-04T21:30:02+08:00",
+      "display_time": 1796391002,
+      "title": "",
+      "content": "加拿大11月就业参与率 64.7%，预期 64.8%，前值 64.8%。",
+      "score": 1,
+      "uri": "https://wallstreetcn.com/livenews/3210699",
       "images": [],
       "article": null
     },
@@ -52663,6 +52783,42 @@
       "article": null
     },
     {
+      "id": 3208555,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI环比初值 -0.6%，预期 -0.5%，前值 0.5%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208555",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3208554,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI同比初值 3.7%，预期 3.8%，前值 4%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208554",
+      "images": [],
+      "article": null
+    },
+    {
+      "id": 3208553,
+      "time": "18:00:02",
+      "datetime": "2026-12-01T18:00:02+08:00",
+      "display_time": 1796119202,
+      "title": "",
+      "content": "欧元区11月调和CPI同比初值 3.7%，预期 3.8%，前值 4%。",
+      "score": 2,
+      "uri": "https://wallstreetcn.com/livenews/3208553",
+      "images": [],
+      "article": null
+    },
+    {
       "id": 3208550,
       "time": "17:54:35",
       "datetime": "2026-12-01T17:54:35+08:00",
@@ -55034,18 +55190,6 @@
       "content": "越南11月制造业PMI 52.1，前值 52.3。",
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3208252",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3208251,
-      "time": "08:30:00",
-      "datetime": "2026-12-01T08:30:00+08:00",
-      "display_time": 1796085000,
-      "title": "",
-      "content": "日本11月制造业PMI终值 53.6，初值 53.7。",
-      "score": 2,
-      "uri": "https://wallstreetcn.com/livenews/3208251",
       "images": [],
       "article": null
     },
