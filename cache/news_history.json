@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:34:48.825420+08:00",
+  "generated_at": "2026-12-11T07:44:00.127792+08:00",
   "retention_days": 10,
   "items": [
     {
@@ -700,7 +700,11 @@
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3213633",
       "images": [],
-      "article": null
+      "article": {
+        "id": 3787843,
+        "title": "Anthropic CEO点名黄仁勋、扎克伯格“不懂AI”：AI安全不是修Bug那么简单，网友质疑：自我高估？",
+        "uri": "https://wallstreetcn.com/articles/3787843"
+      }
     },
     {
       "id": 3213632,
@@ -772,7 +776,11 @@
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3213627",
       "images": [],
-      "article": null
+      "article": {
+        "id": 3787842,
+        "title": "Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段",
+        "uri": "https://wallstreetcn.com/articles/3787842"
+      }
     },
     {
       "id": 3213626,
@@ -832,7 +840,11 @@
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3213625",
       "images": [],
-      "article": null
+      "article": {
+        "id": 3787847,
+        "title": "微软罕见发布紧急补丁！高危IIS漏洞已遭黑客利用，无需登录即可绕过访问限制",
+        "uri": "https://wallstreetcn.com/articles/3787847"
+      }
     },
     {
       "id": 3213623,
@@ -1528,7 +1540,11 @@
       "images": [
         "https://wpimg-wscn.awtmt.com/3278631e-921a-4d9a-8249-01fd5682fb0b.png"
       ],
-      "article": null
+      "article": {
+        "id": 3787842,
+        "title": "Nscale董事会考虑出售西弗吉尼亚旗舰数据中心，知情人士称出售是最后手段",
+        "uri": "https://wallstreetcn.com/articles/3787842"
+      }
     },
     {
       "id": 3213563,
@@ -49183,42 +49199,6 @@
       "content": "韩国11月进口同比 42.4%，预期 38.8%，前值 36%。",
       "score": 2,
       "uri": "https://wallstreetcn.com/livenews/3208240",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3208238,
-      "time": "07:50:37",
-      "datetime": "2026-12-01T07:50:37+08:00",
-      "display_time": 1796082637,
-      "title": "小鹏集团称机器人业务利润三五年内可能超过汽车",
-      "content": "小鹏集团首席执行官何小鹏说，预计未来三到五年内，其人形机器人业务的利润将超过汽车业务。 小鹏集团计划明年1月开始量产IRON人形机器人，并于2027年第二季度发售，而且明年也会向公众交付。小鹏计划生产的机器人中，约98%将供外部商业合作伙伴使用，而非自用。（彭博）",
-      "score": 1,
-      "uri": "https://wallstreetcn.com/livenews/3208238",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3208237,
-      "time": "07:50:09",
-      "datetime": "2026-12-01T07:50:09+08:00",
-      "display_time": 1796082609,
-      "title": "",
-      "content": "日本三季度企业资本支出同比 5.4%，预期 4.3%，前值 1.6%。",
-      "score": 1,
-      "uri": "https://wallstreetcn.com/livenews/3208237",
-      "images": [],
-      "article": null
-    },
-    {
-      "id": 3208236,
-      "time": "07:49:16",
-      "datetime": "2026-12-01T07:49:16+08:00",
-      "display_time": 1796082556,
-      "title": "伊朗官员：若美再次开战 伊朗将扩大打击范围",
-      "content": "据美国方面11月30日消息，伊朗最高国家安全委员会秘书雷扎伊近日在接受媒体专访时表示，如果美国再次发动对伊朗的战争，伊朗将扩大战场范围。\n伊朗最高国家安全委员会秘书雷扎伊表示，如果美国再次对伊朗发动战争，伊朗的打击将不再受地理边界约束，战争范围将急剧扩大。雷扎伊说，此前的战争中伊朗瞄准的是美方军事目标，如果美国再次对伊朗发动攻击，伊朗将瞄准美方经济目标。伊朗已列出一份美国在本地区的“经济目标清单”，包括通信渠道、人工智能数据中心和美国石油公司等，一旦开战，这些都将成为伊朗的打击对象。美国将为此付出惨重的代价。（央视新闻）",
-      "score": 1,
-      "uri": "https://wallstreetcn.com/livenews/3208236",
       "images": [],
       "article": null
     }
